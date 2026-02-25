@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>XO Battle</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== MAIN MENU ===== -->
+<div id="menu" class="menu">
+    <h1>XO Battle</h1>
+
+    <button onclick="startFriend()">🎮 Play With Friend</button>
+    <button onclick="showDifficulty()">🤖 Play vs Computer</button>
+
+    <div id="difficultyMenu" class="hidden">
+        <h3>Select Difficulty</h3>
+        <button onclick="startAI('easy')">Easy</button>
+        <button onclick="startAI('medium')">Medium</button>
+        <button onclick="startAI('hard')">Hard</button>
+    </div>
+</div>
+
+<!-- ===== GAME SCREEN ===== -->
+<div id="game" class="hidden">
+    <h2 id="status"></h2>
+    <div class="board" id="board"></div>
+
+    <div class="game-buttons">
+        <button onclick="restart()">🔄 Restart</button>
+        <button onclick="backToMenu()">🏠 Main Menu</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
